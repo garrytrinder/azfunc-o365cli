@@ -11,7 +11,7 @@
     "url": "https://garrytrinder.github.io"
   },
   "dependencies": {
-    "@pnp/office365-cli": "^2.3.0"
+    "@pnp/office365-cli": "^2.13.0"
   },
   "devDependencies": {}
 }
